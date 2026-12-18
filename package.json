@@ -8,12 +8,11 @@
     "dev": "npm run i18n && vite --port 5179 --strictPort --host 127.0.0.1",
     "build": "npm run i18n && vite build",
     "preview": "vite preview --port 5179 --strictPort --host 127.0.0.1",
-    "deploy": "npm run build && gh-pages -d dist",
+    "deploy": "npm run build && python tools/publish_pages.py",
     "verify": "python tools/verify.py",
     "art": "python tools/build_art.py"
   },
   "devDependencies": {
-    "gh-pages": "^6.3.0",
     "vite": "^7.0.0"
   }
 }

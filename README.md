@@ -95,6 +95,7 @@ src/
 tools/
   build_art.py     точечные иллюстрации
   build_i18n.py    сборка en/index.html и sah/index.html
+  publish_pages.py публикация dist/ в ветку gh-pages
   verify.py        браузерная проверка
 index.html         русская страница (исходник)
 package.json
