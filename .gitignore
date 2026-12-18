@@ -1,0 +1,10 @@
+node_modules/
+dist/
+/en/
+/sah/
+/work/
+__pycache__/
+*.pyc
+source/img-1.jpg
+.DS_Store
+Thumbs.db

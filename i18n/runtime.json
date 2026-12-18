@@ -1,0 +1,53 @@
+{
+  "ru": {
+    "upper": {
+      "name": "Үөһээ Дойду",
+      "translation": "Верхний мир",
+      "line": "Крона уходит в Үөһээ Дойду — мир светлых божеств айыы."
+    },
+    "middle": {
+      "name": "Орто Дойду",
+      "translation": "Средний мир",
+      "line": "Ствол держит Орто Дойду — землю людей, где рождаются богатыри."
+    },
+    "lower": {
+      "name": "Аллараа Дойду",
+      "translation": "Нижний мир",
+      "line": "Корни уходят в Аллараа Дойду — мир абааһы, откуда приходит беда."
+    }
+  },
+  "en": {
+    "upper": {
+      "name": "Üöhee Doydu",
+      "translation": "Upper World",
+      "line": "The crown reaches into Üöhee Doydu, the world of the luminous aiyy deities."
+    },
+    "middle": {
+      "name": "Orto Doydu",
+      "translation": "Middle World",
+      "line": "Its trunk holds Orto Doydu, the land of people where warriors are born."
+    },
+    "lower": {
+      "name": "Allaraa Doydu",
+      "translation": "Lower World",
+      "line": "The roots reach into Allaraa Doydu, the world of abaahy, where trouble comes from."
+    }
+  },
+  "sah": {
+    "upper": {
+      "name": "Үөһээ Дойду",
+      "translation": "",
+      "line": "Төбөтө Үөһээ Дойдуга — айыы сырдык таҥараларын дойдутугар — тардыһар."
+    },
+    "middle": {
+      "name": "Орто Дойду",
+      "translation": "",
+      "line": "Умнас Орто Дойдуну — бухатыырдар төрүүр дьон дойдуларын — тута турар."
+    },
+    "lower": {
+      "name": "Аллараа Дойду",
+      "translation": "",
+      "line": "Силистэр Аллараа Дойдуга — абааһы дойдутугар, алдьархай кэлэр сиригэр — түһэллэр."
+    }
+  }
+}

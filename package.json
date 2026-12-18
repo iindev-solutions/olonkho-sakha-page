@@ -1,0 +1,19 @@
+{
+  "name": "olonkho-sakha-page",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "i18n": "python tools/build_i18n.py",
+    "dev": "npm run i18n && vite --port 5179 --strictPort --host 127.0.0.1",
+    "build": "npm run i18n && vite build",
+    "preview": "vite preview --port 5179 --strictPort --host 127.0.0.1",
+    "deploy": "npm run build && gh-pages -d dist",
+    "verify": "python tools/verify.py",
+    "art": "python tools/build_art.py"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "vite": "^7.0.0"
+  }
+}
