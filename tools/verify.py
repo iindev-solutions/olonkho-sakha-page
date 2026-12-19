@@ -34,7 +34,7 @@ LANGUAGES = (
         "path": "",
         "html_lang": "ru",
         "title": "Олонхо — сказ о богатырях трёх миров",
-        "andika": False,
+        "sakha_font": False,
         "uppercase": True,
         "worlds": {
             "upper": "Үөһээ Дойду",
@@ -47,7 +47,7 @@ LANGUAGES = (
         "path": "en/",
         "html_lang": "en",
         "title": "Olonkho — a tale of heroes of three worlds",
-        "andika": False,
+        "sakha_font": False,
         "uppercase": True,
         "worlds": {
             "upper": "Üöhee Doydu",
@@ -60,7 +60,7 @@ LANGUAGES = (
         "path": "sah/",
         "html_lang": "sah-Latn",
         "title": "ɔlɔŋqɔ — ys dɔjdu buqatɯ:rdarɯn tuhunan ɔstuɔruja",
-        "andika": True,
+        "sakha_font": True,
         "uppercase": False,
         "worlds": {
             "upper": "whe: dɔjdu",
@@ -234,10 +234,10 @@ def collect_metrics(page, language: dict, base_url: str) -> dict:
                 fonts: {
                     onest: document.fonts.check('16px Onest', 'Олонхо'),
                     mono: document.fonts.check('16px "JetBrains Mono"', 'Олонхо'),
-                    andika: document.fonts.check('16px "Andika Sakha"', 'ŋɔɕɟɯɲʃʎʒʦ'),
+                    sakhaFont: document.fonts.check('16px "Noto Sans Sakha"', 'ŋɔɕɟɯɲʃʎʒʦ'),
                 },
-                andikaLoaded: Array.from(document.fonts)
-                    .filter(font => font.family.includes('Andika') && font.status === 'loaded')
+                sakhaFontLoaded: Array.from(document.fonts)
+                    .filter(font => font.family.includes('Noto Sans Sakha') && font.status === 'loaded')
                     .map(font => font.weight)
                     .sort(),
                 eyebrowTransform: styleOf('.eyebrow').textTransform,
@@ -272,11 +272,11 @@ def assert_page_basics(metrics: dict, language: dict) -> None:
         metrics["activeLinkPath"] == metrics["expectedActivePath"]
     ), f"{language['code']}: active link resolves to {metrics['activeLinkPath']} instead of {metrics['expectedActivePath']}"
     assert metrics["fonts"]["onest"] and metrics["fonts"]["mono"], f"{language['code']}: core fonts missing"
-    if language["andika"]:
-        assert metrics["fonts"]["andika"], "sah: Andika glyphs not available"
-        assert metrics["andikaLoaded"] == ["400", "500 900"], f"sah: Andika weights {metrics['andikaLoaded']}"
+    if language["sakha_font"]:
+        assert metrics["fonts"]["sakhaFont"], "sah: Sakha glyphs not available"
+        assert metrics["sakhaFontLoaded"] == ["400", "500 900"], f"sah: Sakha font weights {metrics['sakhaFontLoaded']}"
     else:
-        assert not metrics["andikaLoaded"], f"{language['code']}: Andika should not load"
+        assert not metrics["sakhaFontLoaded"], f"{language['code']}: Sakha font should not load"
     expected_transform = "none" if not language["uppercase"] else "uppercase"
     assert (
         metrics["eyebrowTransform"] == expected_transform
@@ -384,7 +384,7 @@ def check_page_desktop(browser, base_url: str, language: dict, errors: list[str]
     url = page_url(base_url, language)
     page = open_page(context, url, label, errors)
     metrics = collect_metrics(page, language, base_url)
-    print(label, "metrics:", {key: metrics[key] for key in ("scrollWidth", "innerWidth", "scrollHeight", "andikaLoaded", "eyebrowTransform")})
+    print(label, "metrics:", {key: metrics[key] for key in ("scrollWidth", "innerWidth", "scrollHeight", "sakhaFontLoaded", "eyebrowTransform")})
     assert_page_basics(metrics, language)
     page.screenshot(path=str(SHOTS / f"{shots_prefix}-{code}-desktop-fold.png"))
 

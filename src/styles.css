@@ -55,20 +55,20 @@
 }
 
 @font-face {
-  font-family: "Andika Sakha";
+  font-family: "Noto Sans Sakha";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/andika-sakha-400.woff2") format("woff2");
+  src: url("/fonts/noto-sans-sakha-400.woff2") format("woff2");
   unicode-range: U+014B, U+0254-0255, U+025F, U+026F, U+0272, U+0283, U+028E, U+0292, U+02A6;
 }
 
 @font-face {
-  font-family: "Andika Sakha";
+  font-family: "Noto Sans Sakha";
   font-style: normal;
   font-weight: 500 900;
   font-display: swap;
-  src: url("/fonts/andika-sakha-600.woff2") format("woff2");
+  src: url("/fonts/noto-sans-sakha-700.woff2") format("woff2");
   unicode-range: U+014B, U+0254-0255, U+025F, U+026F, U+0272, U+0283, U+028E, U+0292, U+02A6;
 }
 
@@ -86,8 +86,8 @@
   --dot: #e6e3d7;
   --amber: #d9a45b;
   --amber-soft: rgba(217, 164, 91, 0.14);
-  --font-sans: "Onest", "Andika Sakha", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", "Andika Sakha", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --font-sans: "Onest", "Noto Sans Sakha", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Noto Sans Sakha", ui-monospace, "Cascadia Mono", Consolas, monospace;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --container: 1120px;
   --gutter: clamp(16px, 3vw, 28px);

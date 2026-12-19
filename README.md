@@ -14,7 +14,7 @@
 
 Строки перевода лежат в `i18n/text.en.json` и `i18n/text.sah.json`. Заголовки и описания лежат в `i18n/meta.json`. Тексты трёх миров для переключателя сигилов лежат в `i18n/runtime.json`.
 
-Якутский текст хранится в кириллице. При сборке скрипт переводит его в латиницу Новгородова. Правила лежат в `i18n/novgorodov.py`. Основа правил — проект [sakha-novgorodov](https://github.com/s4m5apu3l/sakha-novgorodov). Якутская страница получает `lang="sah-Latn"`. Особые знаки (ŋ ɔ ɕ ɟ ɯ ɲ ʃ ʎ ʒ ʦ) рисует шрифт Andika.
+Якутский текст хранится в кириллице. При сборке скрипт переводит его в латиницу Новгородова. Правила лежат в `i18n/novgorodov.py`. Основа правил — проект [sakha-novgorodov](https://github.com/s4m5apu3l/sakha-novgorodov). Якутская страница получает `lang="sah-Latn"`. Особые знаки (ŋ ɔ ɕ ɟ ɯ ɲ ʃ ʎ ʒ ʦ) рисует шрифт Noto Sans Sakha.
 
 Английский и якутский переводы сделаны машинно через Google Translate (ru → sah). Им нужна проверка носителем языка.
 
@@ -33,7 +33,7 @@ npm run art
 ## Стек
 
 - Vite 7 и чистые HTML, CSS и JavaScript, без фреймворка.
-- Шрифты Onest, JetBrains Mono и Andika лежат локально в `public/fonts/`.
+- Шрифты Onest, JetBrains Mono и Noto Sans Sakha лежат локально в `public/fonts/`.
 - `base: "./"` в `vite.config.js`: сборка работает и в корне домена, и в подпапке.
 - Vite собирает три страницы: `index.html`, `en/index.html` и `sah/index.html`.
 
@@ -86,7 +86,7 @@ i18n/
   text.sah.json    якутские строки в кириллице
 public/
   art/             точечные WebP-иллюстрации
-  fonts/           Onest, JetBrains Mono, Andika и тексты OFL
+  fonts/           Onest, JetBrains Mono, Noto Sans Sakha и тексты OFL
   favicon.svg
 source/            исходные рисунки (img-2.jpg — img-5.jpg)
 src/
@@ -110,5 +110,5 @@ GitHub Pages отдаёт ветку `gh-pages`. Команда `npm run deploy`
 
 ## Шрифты и права
 
-- Onest, JetBrains Mono и Andika распространяются по лицензии SIL Open Font License. Тексты лицензий лежат в `public/fonts/OFL-*.txt`.
+- Onest, JetBrains Mono и Noto Sans Sakha распространяются по лицензии SIL Open Font License. Тексты лицензий лежат в `public/fonts/OFL-*.txt`.
 - Рисунки в `source/` и иллюстрации в `public/art/` — личные работы автора. Не используйте их без разрешения.
